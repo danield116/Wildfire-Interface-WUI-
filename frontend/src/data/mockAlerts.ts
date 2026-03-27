@@ -4,7 +4,7 @@ export const mockAlerts: AlertItem[] = [
   {
     id: "wf-edm-001",
     title: "Wildfire",
-    region: "Edmonton, AB",
+    region: "Chipewyan Lake, AB",
     issuedAt: "Issued Mar 27, 2026 · 9:15 PM",
     severity: "critical",
     description:

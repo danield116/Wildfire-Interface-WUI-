@@ -22,7 +22,7 @@ app.get("/api/fwi/current", (_req, res) => {
   // TODO: Replace with 433 MHz transmitter CSV ingest + Canadian FWI computation.
   // For now we return a mock score so the frontend wiring is complete.
   const payload: z.infer<typeof FwiResponseSchema> = {
-    region: "Edmonton, AB",
+    region: "Chipewyan Lake, AB",
     fwi: 27.4,
     rating: "critical",
     updatedAt: new Date().toISOString()
